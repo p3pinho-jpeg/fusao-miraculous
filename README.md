@@ -1,2 +1,0 @@
-# MiraculousRP
-Coisas sobre miraculous
